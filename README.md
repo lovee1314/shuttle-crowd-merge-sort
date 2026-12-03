@@ -1,14 +1,3 @@
----
-title: Shuttle Crowd Ranking
-emoji: 🚌
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 6.32.0
-app_file: app.py
-pinned: false
----
-
 # Shuttle Crowd Ranking with Merge Sort
 
 ## Chosen Problem
@@ -69,11 +58,13 @@ Run the tests with:
 python -m unittest discover -s tests -v
 ```
 
-For a Hugging Face Space, create a **Gradio** Space and upload `app.py` and `requirements.txt` (and this README if desired). The Space runs `app.py`. Verify its public URL and add it below.
+The local app uses **Gradio**. The Hugging Face Space below is a browser preview that executes the same Python parsing, merge sort, trace, and rendering functions through Pyodide. It uses an HTML interface because this new Hugging Face account cannot create a hosted Gradio Space on its free tier. The [Space files](https://huggingface.co/spaces/austinliu121/shuttle-crowd-merge-sort/tree/main) include its browser page. Run `app.py` locally to inspect the Gradio GUI required by the course.
 
 ## Hugging Face Link
 
-Deployment has not been performed. Add the working Space URL before submitting on OnQ. Also submit the GitHub repository URL; a local copy of this project is not a repository link.
+https://huggingface.co/spaces/austinliu121/shuttle-crowd-merge-sort
+
+The published page was tested with the six sample stops: it showed 39 trace steps and recommended Student Centre (44), with Gym (44) second. It also showed a validation message for a negative count. The public Space is a working Python browser preview; its interface is HTML rather than Gradio.
 
 ## GitHub Repository
 
@@ -96,8 +87,8 @@ The automated tests in `tests/test_app.py` cover these cases. Run `python -m uni
 | Previous/next at either end of the trace | Stay within the valid step range | Stayed at first or last step |
 | Quoted comma and HTML-like stop name | Parse comma correctly and escape displayed HTML | Name retained comma; HTML escaped |
 
-The demo screenshot above records a successful example run. Before submission, also try changing the textbox values in the deployed Space and capture any additional evidence you want to include.
+The screenshots above record the local Gradio app. The public Space was also tested with the sample and a negative input.
 
 ## Author & AI Acknowledgment
 
-Author: **lovee1314** (GitHub username; replace with the name required by the course if different). The initial project files and documentation were generated with OpenAI Codex. The student should review the algorithm, run the tests, and make any changes needed before submitting. No external code or dataset was used.
+Author: **Austin Liu** (GitHub: lovee1314). OpenAI Codex assisted with the implementation, tests, documentation, and deployment. The student should review the algorithm and documentation before submitting. No external code or dataset was used.
