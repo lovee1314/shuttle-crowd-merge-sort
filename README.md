@@ -91,4 +91,4 @@ The screenshots above record the local Gradio app. The public Space was also tes
 
 ## Author & AI Acknowledgment
 
-Author: **Austin Liu** (GitHub: lovee1314). OpenAI Codex assisted with the implementation, tests, documentation, and deployment. The student should review the algorithm and documentation before submitting. No external code or dataset was used.
+Author: **Austin Liu** (GitHub: lovee1314). I used OpenAI Codex to help draft and revise the Python code, identify and fix errors, prepare edge-case tests, and organize the project explanations in this README. Codex also helped publish the GitHub repository and Hugging Face demo. I am responsible for reviewing and understanding the final project before submission. The example data is generated in the app; no external dataset was used.
