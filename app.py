@@ -204,13 +204,13 @@ def build_ui():
     .lanes section, .merged {background:#f8fafc; padding:14px; border:1px solid #cbd5e1; border-radius:12px;}
     .lanes h3, .merged h3 {font-size:.95rem; margin:0 0 10px; color:#334155;}
     .merged {margin-top:14px; background:#eff6ff;}
-    .stop {display:flex; justify-content:space-between; padding:8px 10px; margin:5px 0; border-radius:8px; background:white; border:1px solid #cbd5e1; gap:10px;}
+    .stop {display:flex; justify-content:space-between; padding:8px 10px; margin:5px 0; border-radius:8px; background:white; color:#0f172a; border:1px solid #cbd5e1; gap:10px;}
     .stop.active {background:#fef3c7; border:2px solid #d97706;}
     .stop strong {color:#1d4ed8;}
     .empty {color:#64748b; font-style:italic;}
     .ranking-note {font-size:1.05rem;}
     table {border-collapse:collapse; width:100%;} th,td {text-align:left; padding:8px; border-bottom:1px solid #cbd5e1;}
-    th {background:#eff6ff;}
+    th {background:#eff6ff; color:#0f172a;}
     @media(max-width:650px) {.lanes {grid-template-columns:1fr;}}
     """
     with gr.Blocks(title="Shuttle Crowd Ranking | Merge Sort") as demo:
