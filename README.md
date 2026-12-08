@@ -62,7 +62,9 @@ The application in `app.py` uses **Gradio** locally and is configured for Render
 
 ## Render Deployment
 
-The course's December 2 update directs students without a working Gradio deployment on Hugging Face to submit a Render Web Service link. Connect this GitHub repository to a Render **Web Service** with the following settings:
+**Live Gradio app:** https://shuttle-crowd-merge-sort.onrender.com/
+
+The course's December 2 update directs students without a working Gradio deployment on Hugging Face to submit a Render Web Service link. This GitHub repository is connected to a free Render **Web Service** with the following settings:
 
 | Setting | Value |
 | --- | --- |
@@ -70,7 +72,7 @@ The course's December 2 update directs students without a working Gradio deploym
 | Build command | `pip install -r requirements.txt` |
 | Start command | `python app.py` |
 
-`app.py` binds Gradio to `0.0.0.0` and the port supplied by Render's `PORT` environment variable. When `PORT` is absent, it uses port 7860 for local runs. The public Render URL should be added here after deployment and tested with the sample input and an invalid count before submission.
+`app.py` binds Gradio to `0.0.0.0` and the port supplied by Render's `PORT` environment variable. When `PORT` is absent, it uses port 7860 for local runs. Free Render instances may take extra time to start after inactivity.
 
 ## GitHub Repository
 
