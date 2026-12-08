@@ -119,7 +119,7 @@ def cards(items, active=None):
     for index, item in enumerate(items):
         selected = " active" if index == active else ""
         parts.append(
-            f'<div class="stop{selected}"><span>{html.escape(item["name"])}</span>'
+            f'<div class="stop{selected}"><span style="color:#0f172a">{html.escape(item["name"])}</span>'
             f'<strong>{item["count"]}</strong></div>'
         )
     return "".join(parts)
