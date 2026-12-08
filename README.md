@@ -58,13 +58,19 @@ Run the tests with:
 python -m unittest discover -s tests -v
 ```
 
-The local app uses **Gradio**. The Hugging Face Space below is a browser preview that executes the same Python parsing, merge sort, trace, and rendering functions through Pyodide. It uses an HTML interface because this new Hugging Face account cannot create a hosted Gradio Space on its free tier. The [Space files](https://huggingface.co/spaces/austinliu121/shuttle-crowd-merge-sort/tree/main) include its browser page. Run `app.py` locally to inspect the Gradio GUI required by the course.
+The application in `app.py` uses **Gradio** locally and is configured for Render. The previous Hugging Face HTML preview is not the course deployment because it does not run the Gradio interface.
 
-## Hugging Face Link
+## Render Deployment
 
-https://huggingface.co/spaces/austinliu121/shuttle-crowd-merge-sort
+The course's December 2 update directs students without a working Gradio deployment on Hugging Face to submit a Render Web Service link. Connect this GitHub repository to a Render **Web Service** with the following settings:
 
-The published page was tested with the six sample stops: it showed 39 trace steps and recommended Student Centre (44), with Gym (44) second. It also showed a validation message for a negative count. The public Space is a working Python browser preview; its interface is HTML rather than Gradio.
+| Setting | Value |
+| --- | --- |
+| Language | Python |
+| Build command | `pip install -r requirements.txt` |
+| Start command | `python app.py` |
+
+`app.py` binds Gradio to `0.0.0.0` and the port supplied by Render's `PORT` environment variable. When `PORT` is absent, it uses port 7860 for local runs. The public Render URL should be added here after deployment and tested with the sample input and an invalid count before submission.
 
 ## GitHub Repository
 
@@ -87,8 +93,8 @@ The automated tests in `tests/test_app.py` cover these cases. Run `python -m uni
 | Previous/next at either end of the trace | Stay within the valid step range | Stayed at first or last step |
 | Quoted comma and HTML-like stop name | Parse comma correctly and escape displayed HTML | Name retained comma; HTML escaped |
 
-The screenshots above record the local Gradio app. The public Space was also tested with the sample and a negative input.
+The screenshots above record the local Gradio app. The same `app.py` is the entry point for the Render deployment.
 
 ## Author & AI Acknowledgment
 
-Author: **Austin Liu** (GitHub: lovee1314). I used OpenAI Codex to help draft and revise the Python code, identify and fix errors, prepare edge-case tests, and organize the project explanations in this README. Codex also helped publish the GitHub repository and Hugging Face demo. I am responsible for reviewing and understanding the final project before submission. The example data is generated in the app; no external dataset was used.
+Author: **Austin Liu** (GitHub: lovee1314). I used OpenAI Codex to help draft and revise the Python code, identify and fix errors, prepare edge-case tests, and organize the project explanations in this README. Codex also helped publish the GitHub repository and prepare the deployment. I am responsible for reviewing and understanding the final project before submission. The example data is generated in the app; no external dataset was used.

@@ -3,6 +3,7 @@
 import csv
 import html
 import io
+import os
 
 
 EXAMPLE = "Library, 27\nStudent Centre, 44\nWest Campus, 12\nUnion Street, 35\nGym, 44\nResidence, 19"
@@ -237,4 +238,8 @@ def build_ui():
 
 if __name__ == "__main__":
     demo, stylesheet = build_ui()
-    demo.launch(css=stylesheet)
+    demo.launch(
+        css=stylesheet,
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860)),
+    )
